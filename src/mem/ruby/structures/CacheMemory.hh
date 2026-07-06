@@ -120,6 +120,8 @@ class CacheMemory : public SimObject
 
     Cycles getTagLatency() const { return tagArray.getLatency(); }
     Cycles getDataLatency() const { return dataArray.getLatency(); }
+    Cycles getDataReadLatency() const { return m_data_read_latency; }
+    Cycles getDataWriteLatency() const { return m_data_write_latency; }
 
     bool isBlockInvalid(int64_t cache_set, int64_t loc);
     bool isBlockNotBusy(int64_t cache_set, int64_t loc);
@@ -198,6 +200,8 @@ class CacheMemory : public SimObject
     int m_start_index_bit;
     bool m_resource_stalls;
     int m_block_size;
+    Cycles m_data_read_latency;
+    Cycles m_data_write_latency;
 
     /**
      * We store all the ReplacementData in a 2-dimensional array. By doing

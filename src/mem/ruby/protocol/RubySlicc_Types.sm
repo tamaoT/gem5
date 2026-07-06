@@ -219,6 +219,8 @@ structure (CacheMemory, external = "yes") {
   bool isTagPresent(Addr);
   Cycles getTagLatency();
   Cycles getDataLatency();
+  Cycles getDataReadLatency();
+  Cycles getDataWriteLatency();
   void setMRU(Addr);
   void setMRU(Addr, int);
   void setMRU(AbstractCacheEntry);
