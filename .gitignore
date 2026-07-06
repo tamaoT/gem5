@@ -36,3 +36,12 @@ configs/dram/lowp_sweep.cfg
 .vscode
 typings
 .DS_Store
+# My experiment results
+result_*/
+
+# Logs
+log
+*.log
+
+# VSCode workspace
+*.code-workspace
